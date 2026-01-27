@@ -1,0 +1,119 @@
+# Sensitive Data - Connectome Files
+data/connectome/*.mat
+data/connectome/*.nii
+data/connectome/*.nii.gz
+
+# Sensitive Data - Behavioral/Clinical Data
+data/behaviour/*.csv
+data/behaviour/*.xlsx
+data/behaviour/*.txt
+
+# Generated Matrices
+matrices/
+matrices_raw/
+matrices_minmaxscaled/
+
+# Analysis Results
+Results/
+!Results/.gitkeep
+!Results/README.md
+!Results/*/.gitkeep
+results/*/
+!results/.gitkeep
+!results/README.md
+!results/*/.gitkeep
+NBSPredict*.mat
+NBSPredict*.txt
+design.mat
+
+# Legacy Mediation Analysis Outputs (old structure)
+mediation_analysis/mediation_analysis/
+mediation_analysis/filtered_connections/
+mediation_analysis/*.csv
+mediation_analysis/*.txt
+
+# Network Assignment Outputs (except mappings)
+data/network_assignment/node_to_network_mapping.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.autosave
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Documentation figures from notes (embedded images)
+notes.rtfd/
+docs/figures/*.png
+docs/figures/*.jpg
+
+# Legacy/Unused
+MusTraining_F3/
+paper writing/
+NBSPredict_Structure_Tree.txt
+
+# Keep empty directories
+!data/connectome/.gitkeep
+!data/behaviour/.gitkeep
+!data/network_assignment/.gitkeep
+!matrices/.gitkeep
